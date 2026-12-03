@@ -7,6 +7,7 @@ OC.L10N.register(
     "Save" : "Gorde",
     "Today" : "Gaur",
     "Tomorrow" : "Bihar",
+    "Yesterday" : "Atzo",
     "Recent" : "Azkenak"
 },
 "nplurals=2; plural=(n != 1);");
