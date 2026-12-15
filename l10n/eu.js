@@ -1,13 +1,30 @@
 OC.L10N.register(
     "birthday_widget",
     {
+    "Birthdays" : "Urtebetetzeak",
+    "Birthday widget" : "Urtebetetzeen widgeta",
+    "Birthday Widget" : "Urtebetetzeen widgeta",
+    "The birthday calendar is disabled globally by the administrator." : "Administratzaileak urtebetetzeen egutegia globalki desgaitu du.",
     "Enable" : "Aktibatu",
+    "Your personal birthday calendar is disabled." : "Zure urtebetetzeen egutegi pertsonala desgaituta dago.",
     "Settings saved" : "Ezarpenak gordeta",
     "Failed to save settings" : "Ezarpenak gordetzeak huts egin du",
+    "Configure the date range for displaying birthdays in the dashboard widget." : "Konfiguratu panelaren widgetean urtebetetzeak bistaratzeko data-tartea.",
+    "Days in the past" : "Iraganeko egunak",
+    "Show birthdays that occurred up to this many days ago" : "Erakutsi duela gehienez hainbeste egun izandako urtebetetzeak",
+    "Days in the future" : "Etorkizuneko egunak",
+    "Show birthdays that will occur within this many days" : "Erakutsi hurrengo hainbeste egunetan izango diren urtebetetzeak",
     "Save" : "Gorde",
     "Today" : "Gaur",
     "Tomorrow" : "Bihar",
     "Yesterday" : "Atzo",
-    "Recent" : "Azkenak"
+    "No birthdays" : "Urtebetetzerik ez",
+    "Add birthday dates to your contacts to see them here" : "Gehitu urtebetetze-datak zure kontaktuei hemen ikusteko",
+    "Recent" : "Azkenak",
+    "Upcoming" : "Hurrengoak",
+    "_Turns %n year old_::_Turns %n years old_" : ["Urte %n beteko du","%n urte beteko ditu"],
+    "_turned %n year old_::_turned %n years old_" : ["urte %n bete zuen","%n urte bete zituen"],
+    "_turns %n year old_::_turns %n years old_" : ["urte %n beteko du","%n urte beteko ditu"],
+    "Failed to enable birthday calendar" : "Ezin izan da urtebetetzeen egutegia gaitu"
 },
 "nplurals=2; plural=(n != 1);");
