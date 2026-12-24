@@ -11,7 +11,7 @@ OC.L10N.register(
     "Failed to save settings" : "Det gick inte att spara inställningarna",
     "Configure the date range for displaying birthdays in the dashboard widget." : "Ange datumintervallet för födelsedagar som ska visas i widgeten på översikten.",
     "Days in the past" : "Dagar bakåt",
-    "Show birthdays that occurred up to this many days ago" : "Visa födelsedagar som inföll högst så här många dagar sedan",
+    "Show birthdays that occurred up to this many days ago" : "Visa födelsedagar som inföll för högst så många dagar sedan",
     "Days in the future" : "Dagar framåt",
     "Show birthdays that will occur within this many days" : "Visa födelsedagar som infaller inom så här många dagar",
     "Save" : "Spara",
