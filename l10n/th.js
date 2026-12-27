@@ -1,12 +1,30 @@
 OC.L10N.register(
     "birthday_widget",
     {
+    "Birthdays" : "วันเกิด",
+    "Birthday widget" : "วิดเจ็ตวันเกิด",
+    "Birthday Widget" : "วิดเจ็ตวันเกิด",
+    "The birthday calendar is disabled globally by the administrator." : "ปฏิทินวันเกิดถูกปิดใช้งานโดยผู้ดูแลระบบทั่วทั้งระบบ",
+    "Enable" : "เปิดใช้งาน",
+    "Your personal birthday calendar is disabled." : "ปฏิทินวันเกิดส่วนตัวของคุณถูกปิดใช้งาน",
     "Settings saved" : "บันทึกการตั้งค่าแล้ว",
     "Failed to save settings" : "ไม่สามารถบันทึกการตั้งค่าได้",
+    "Configure the date range for displaying birthdays in the dashboard widget." : "กำหนดช่วงวันที่สำหรับแสดงวันเกิดในวิดเจ็ตแดชบอร์ด",
+    "Days in the past" : "จำนวนวันในอดีต",
+    "Show birthdays that occurred up to this many days ago" : "แสดงวันเกิดที่เกิดขึ้นถึงจำนวนวันนี้ในอดีต",
+    "Days in the future" : "จำนวนวันในอนาคต",
+    "Show birthdays that will occur within this many days" : "แสดงวันเกิดที่จะเกิดขึ้นภายในจำนวนวันนี้",
     "Save" : "บันทึก",
     "Today" : "วันนี้",
     "Tomorrow" : "พรุ่งนี้",
     "Yesterday" : "เมื่อวาน",
-    "Recent" : "ล่าสุด"
+    "No birthdays" : "ไม่มีวันเกิด",
+    "Add birthday dates to your contacts to see them here" : "เพิ่มวันที่วันเกิดในรายชื่อติดต่อของคุณเพื่อดูที่นี่",
+    "Recent" : "ล่าสุด",
+    "Upcoming" : "กำลังจะมาถึง",
+    "_Turns %n year old_::_Turns %n years old_" : ["อายุครบ %n ปี"],
+    "_turned %n year old_::_turned %n years old_" : ["อายุครบ %n ปี"],
+    "_turns %n year old_::_turns %n years old_" : ["อายุครบ %n ปี"],
+    "Failed to enable birthday calendar" : "ไม่สามารถเปิดใช้งานปฏิทินวันเกิดได้"
 },
 "nplurals=1; plural=0;");
